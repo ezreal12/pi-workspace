@@ -1,0 +1,24 @@
+# Pi 업스트림 소스 (별도 git repo — 서브모듈로 관리하거나 직접 클론)
+pi/
+
+# Node 빌드 산출물
+node_modules/
+dist/
+*.js.map
+*.d.ts.map
+
+# Pi 런타임 캐시
+.pi/agent/mcp-cache.json
+.pi/agent/mcp-npx-cache.json
+.pi/agent/bin/
+
+# Pi 세션 (용량이 크고 개인 데이터 포함)
+.pi/agent/sessions/
+
+# 로그
+**/*.log
+.claude/logs/
+
+# 임시
+.verification-results/
+.pi-lifeline.before-verification/

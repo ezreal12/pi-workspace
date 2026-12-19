@@ -1,0 +1,5 @@
+{
+  "packages": ["../extensions/pi-claude-parity-enforcer"],
+  "defaultProvider": "zai",
+  "defaultModel": "glm-4.5-air"
+}
